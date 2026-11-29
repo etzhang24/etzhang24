@@ -2,9 +2,9 @@
 
 CS @ Columbia University (SEAS ’28) · Co-founder & Technical Lead at [Columbia Software Solutions](https://github.com/columbiasoftwaresolutions) · Previously SWE intern at Corning
 
-## First Place at the Google DeepMind Gemini 4 NYC Hackathon +  Best Use of Managed Agents.
+## First Place at the Google DeepMind Gemini 4 NYC Hackathon + Best Use of Managed Agents
 
-** Adaptive NPCs**
+**Adaptive NPCs**
 
 We built an agentic runtime that lets game studios personalize NPC behavior to each player’s playstyle. It analyzes live gameplay and updates behavior rules between rounds, while the game engine still makes each move locally.
 
